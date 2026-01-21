@@ -1,0 +1,460 @@
+/* ----- Header ----- */
+.header-principale {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    color: #000;
+}
+
+.menu a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+/* Bouton "Discutons de ton projet" */
+#btn-projet {
+    background-color: #000; 
+    color: #fff;            
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#btn-projet:hover {
+    background-color: #333; 
+}
+
+
+
+
+
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+}
+
+.hero-left {
+    max-width: 600px;
+}
+
+.hero-left h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-left p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.hero-left .hero-description {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.hero-buttons button {
+    padding: 12px 20px;
+    margin-right: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-buttons button:first-child {
+    background-color: #000;
+    color: #fff;
+}
+
+.hero-buttons button:last-child {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+}
+
+.hero-right img {
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+
+
+#cv { display: none; margin: 40px auto; width: 900px; background: white; box-shadow: 0 0 10px rgba(0,0,0,0.2); padding: 20px; font-family: Arial, Helvetica, sans-serif; }
+.cv-wrapper { display: flex; }
+.partie_gauche { width: 30%; background-color: #1493dc; color: white; padding: 20px; }
+.partie_gauche img { width: 120px; border-radius: 50%; display: block; margin: 0 auto 20px; }
+.partie_gauche h3 { margin-top: 20px; margin-bottom: 10px; }
+.partie_gauche ul { list-style: none; padding-left: 0; }
+.partie_gauche li { margin-bottom: 8px; }
+.partie_droite { width: 70%; padding: 20px; }
+.partie_droite h2.nom_prenoms { text-align: center; color: #1493dc; margin-bottom: 20px; }
+.partie_droite h2 { background-color: #1493dc; color: white; padding: 8px; margin-top: 20px; text-align: center; }
+.competences-container { display: flex; gap: 20px; margin-top: 10px; }
+.competences-container ul { list-style: none; padding-left: 0; }
+
+#btn-projects { background-color: #fff; color: #000; border: 1px solid #000; }
+
+
+
+.cv {
+  display: none;
+  margin: 40px auto;
+  width: 80%;
+  max-width: 900px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.cv-wrapper {
+  display: flex;
+}
+
+.partie_gauche {
+  width: 30%;
+  background: #1493dc;
+  color: #fff;
+  padding: 20px;
+}
+
+.partie_droite {
+  width: 70%;
+  padding: 20px;
+}
+
+
+
+
+/* ----- Section À propos de moi ----- */
+.section_à_propos {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 40px;
+}
+
+.section_à_propos h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.à_propos_description {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.stat h3 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.stat p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* ----- Section Services ----- */
+.section_services {
+    background-color: #fff;
+    color: #000;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.section_services h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.description_services {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+/* conteneur des services */
+.services_icones {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* carte de service */
+.description_icone {
+    max-width: 200px;
+    margin: 20px;
+}
+
+/* icône */
+.icone {
+    font-size: 48px;
+    color: purple; /* icônes violettes */
+    margin-bottom: 10px;
+}
+
+.titre {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.texte {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+
+
+.section_réalisation {
+    background-color: white;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.description_réalisation h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.description_réalisation {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #555;
+}
+
+.contener_réalisation {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cadre_réalisation{
+    background-color: #f5f5f5;
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.cadre_réalisation img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.cadre_réalisation h3 {
+    margin-top: 15px;
+}
+
+.cadre_réalisation p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+
+.section_des_compétences {
+    background-color: #fde6ec; /* rose clair */
+    padding: 60px 10%;
+}
+
+.section_des_compétences h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+
+.description_des_compétences {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #555;
+}
+
+/* disposition en 2 colonnes */
+.container_des_compétences {
+    max-width: 800px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.compétences{
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.barres_de_progression {
+    width: 100%;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 10px;
+}
+
+.progression {
+    height: 100%;
+    border-radius: 10px;
+    background-color: #7b3fe4; /* violet */
+}
+
+/* niveaux */
+.progression.html { width: 70%; }
+.progression.css { width: 60%; }
+.progression.js { width: 40%; }
+.progression.mobile { width: 30%; }
+
+
+
+.session_blog {
+    background-color: #fef5f5; /* très léger rose/blanc */
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.blog-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.blog-description {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #555;
+}
+
+/* Conteneur des articles */
+.contener_blog {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Cartes individuelles */
+.image_blog {
+    background-color: #fff;
+    width: 30%;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.image_blog_img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.image_blog h3 {
+    margin-bottom: 10px;
+}
+
+.image_blog p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+
+.section_contact {
+    background-color: #000;
+    color: #fff;
+    padding: 80px 40px;
+}
+
+.section_contact h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.description_contact {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    line-height: 1.6;
+}
+
+/* Conteneur principal */
+.contact_contener {
+    display: flex;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Partie gauche */
+.contact_infos {
+    flex: 1;
+}
+
+.info_item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.icone {
+    font-size: 24px;
+    margin-right: 15px;
+}
+
+/* Partie droite */
+.contact_form {
+    flex: 2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 2fr;
+    gap: 20px;
+}
+
+.contact_form input,
+.contact_form textarea {
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.contact_form textarea {
+    grid-column: span 4;
+    resize: none;
+    height: 120px;
+}
+
+/* Bouton */
+.contact_form button {
+    grid-column: span 4;
+    background-color: #000;
+    color: #fff;
+    padding: 14px;
+    border: 1px solid #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact_form button:hover {
+    background-color: #fff;
+    color: #000;
+}
